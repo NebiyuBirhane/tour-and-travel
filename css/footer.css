@@ -1,0 +1,37 @@
+.footer {
+  background-color: #343a40; /* Dark background */
+  color: white; /* White text */
+}
+
+.footer h5 {
+  font-size: 1.5rem; /* Larger font for headings */
+  margin-bottom: 15px; /* Space below heading */
+}
+
+.footer p {
+  font-size: 1rem; /* Regular font size for paragraphs */
+  line-height: 1.5; /* Space between lines */
+}
+
+.footer a {
+  color: #ffffff; /* White links */
+  text-decoration: none; /* Remove underline */
+}
+
+.footer a:hover {
+  text-decoration: underline; /* Underline on hover */
+}
+
+.footer .list-unstyled {
+  padding: 0; /* Remove padding from list */
+}
+
+.footer .list-unstyled li {
+  margin-bottom: 10px; /* Space between list items */
+}
+
+/* Center text for the copyright notice */
+.footer .text-center {
+  margin-top: 20px;
+  font-size: 0.9rem; /* Smaller font for copyright notice */
+}

@@ -1,0 +1,56 @@
+/* Card Styling */
+.card {
+  border: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  color: #1e7e34;
+  font-weight: bold;
+}
+
+.card-text {
+  color: #555;
+  font-size: 1rem;
+}
+
+.btn-primary {
+  background-color: #1e7e34;
+  border-color: #1e7e34;
+}
+
+.btn-primary:hover {
+  background-color: #145a27;
+  border-color: #145a27;
+}
+
+/* Padding and Layout */
+.container {
+  padding: 20px 0;
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #1e7e34;
+  font-weight: bold;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .card-img-top {
+      height: 150px;
+  }
+}

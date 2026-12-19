@@ -1,0 +1,294 @@
+/* General Styling */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;700&display=swap');
+
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  background-color: #f4f4f9;
+}
+
+/* Navigation Bar Styling */
+.navbar {
+  background-color: #fff;
+  border-bottom: 2px solid #eee;
+  padding: 10px 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  color: #fff;
+}
+
+.navbar-brand {
+  font-family: 'Noto Sans Georgian', Georgia, serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.navbar-nav .nav-item .nav-link {
+  font-family: 'Noto Sans Georgian', Georgia, serif;
+  color: #555;
+  font-size: 1.2rem;
+  margin-left: 0;
+}
+
+.navbar-nav .nav-item .nav-link:hover {
+  color: #1e7e34;
+  text-decoration: none;
+}
+
+/* Navbar: edge-to-edge layout (brand at left edge, links at right edge) */
+.custom-navbar {
+  padding: 10px 0;
+  width: 100%;
+}
+.custom-navbar > .container,
+.custom-navbar .container {
+  max-width: none !important;
+  width: 100% !important;
+  padding: 0 20px !important;
+}
+.custom-navbar .navbar-nav {
+  justify-content: flex-end;
+  width: 100%;
+}
+.custom-navbar .navbar-nav .nav-item {
+  margin: 0;
+}
+.custom-navbar .navbar-nav .nav-item:last-child .nav-link {
+  margin-right: 0;
+}
+
+/* Hero Section */
+.jumbotron {
+  background: linear-gradient(to bottom right, rgba(0,0,0,0.5), rgba(0,0,0,0.3)), url('img/hero-bg.jpg') no-repeat center center;
+  background-size: cover;
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.jumbotron h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.jumbotron p {
+  font-size: 1.3rem;
+  margin-top: 20px;
+}
+
+.jumbotron .btn {
+  font-size: 1.2rem;
+  padding: 10px 30px;
+  margin-top: 20px;
+}
+
+.jumbotron .btn-primary {
+  background-color: #1e7e34;
+  border-color: #1e7e34;
+}
+
+.jumbotron .btn-secondary {
+  background-color: #555;
+  border-color: #555;
+}
+
+/* Content Section */
+.container h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #1e7e34;
+  font-weight: bold;
+}
+
+.container p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.container .btn-info {
+  background-color: #1e7e34;
+  border-color: #1e7e34;
+  color: #fff;
+}
+
+.container .btn-info:hover {
+  background-color: #145a27;
+  border-color: #145a27;
+}
+
+/* Footer Styling */
+footer {
+  background-color: #333;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* Forms: Login, Register */
+.form-container {
+  width: 100%;
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.form-container h2 {
+  margin-bottom: 30px;
+  color: #1e7e34;
+  text-align: center;
+}
+
+.form-container .form-group label {
+  font-weight: bold;
+  color: #555;
+}
+
+.form-container .form-control {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.form-container .btn-primary {
+  background-color: #1e7e34;
+  border-color: #1e7e34;
+  width: 100%;
+  padding: 12px;
+  font-size: 1.1rem;
+  border-radius: 5px;
+}
+
+.form-container .btn-primary:hover {
+  background-color: #145a27;
+  border-color: #145a27;
+}
+
+.form-container .form-text {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* Forms' Footer Links */
+.form-container p {
+  text-align: center;
+}
+
+.form-container a {
+  color: #1e7e34;
+  font-weight: bold;
+}
+
+.form-container a:hover {
+  text-decoration: underline;
+}
+
+/* Admin Dashboard Styling */
+.admin-dashboard {
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 50px auto;
+  max-width: 900px;
+  border-radius: 8px;
+}
+
+.admin-dashboard h1 {
+  color: #1e7e34;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.admin-dashboard .table {
+  margin-top: 20px;
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 1.1rem;
+}
+
+.admin-dashboard .table th,
+.admin-dashboard .table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.admin-dashboard .table th {
+  background-color: #1e7e34;
+  color: white;
+}
+
+.admin-dashboard .btn-success {
+  background-color: #1e7e34;
+  border-color: #1e7e34;
+}
+
+.admin-dashboard .btn-danger {
+  background-color: #d9534f;
+  border-color: #d43f3a;
+}
+
+.admin-dashboard .btn-info {
+  background-color: #5bc0de;
+  border-color: #46b8da;
+}
+
+/* Buttons Hover */
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .jumbotron h1 {
+      font-size: 2.2rem;
+  }
+  
+  .jumbotron p {
+      font-size: 1.1rem;
+  }
+  
+  .jumbotron .btn {
+      font-size: 1rem;
+      padding: 10px 20px;
+  }
+  
+  .container h2 {
+      font-size: 2rem;
+  }
+
+  .form-container {
+      width: 90%;
+      margin: 20px auto;
+  }
+}
+.card {
+  border: 1px solid #ced4da;
+  border-radius: 0.5rem;
+}
+
+.form-control {
+  height: 38px;
+}
+
+.btn {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.text-center a {
+  color: #007bff;
+}

@@ -1,0 +1,20 @@
+.content-section {
+    padding-top: 20px;
+    margin-top: -20px;
+}
+
+.btn-outline-primary {
+    color: var(--primary, #8b4513);
+    border-color: var(--primary, #8b4513);
+}
+
+.btn-outline-primary:hover {
+    background: var(--primary, #8b4513);
+    color: var(--white, #ffffff);
+}
+
+.alert-info {
+    background: #e3f2fd;
+    border: 1px solid #b3d9ff;
+    color: #0c5460;
+}
